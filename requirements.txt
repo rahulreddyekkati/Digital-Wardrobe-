@@ -1,0 +1,11 @@
+Django
+djangorestframework
+mongoengine
+python-dotenv
+django-cors-headers
+Pillow
+PyJWT
+argon2-cffi
+email-validator
+filetype
+requests

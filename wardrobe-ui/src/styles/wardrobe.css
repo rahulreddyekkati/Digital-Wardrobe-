@@ -1,0 +1,68 @@
+.item-card{display:flex;flex-direction:column}
+.item-card .row{margin-top:.3rem}
+
+.image-wrap {
+  width: 100%;
+  height: 240px; /* consistent height */
+  background: #111;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.item-img {
+  max-width: 90%;
+  max-height: 90%;
+  object-fit: contain; /* ensures no stretching */
+  border-radius: 6px;
+}
+
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* one-per-row list */
+.outfits-list {
+  display: grid;
+  grid-template-columns: 1fr;  /* exactly one card per row */
+  gap: 16px;
+}
+
+/* inside each OutfitCard, layout the items neatly without overflow */
+.outfit-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 tiles on wide screens */
+  gap: 12px;
+}
+@media (max-width: 900px) {
+  .outfit-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .outfit-gallery {
+    grid-template-columns: 1fr; /* stack on small screens */
+  }
+}
+
+/* keep images tidy (same as we used on wardrobe cards) */
+.image-wrap {
+  width: 100%;
+  height: 220px;
+  background: #111;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.item-img {
+  max-width: 90%;
+  max-height: 90%;
+  object-fit: contain;
+  border-radius: 6px;
+}

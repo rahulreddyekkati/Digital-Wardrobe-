@@ -45,4 +45,4 @@ Auth, item upload and the wardrobe UI are built. The outfit suggestions page is 
 
 ## Author
 
-Rahul Reddy Ekkati · [LinkedIn](https://www.linkedin.com/in/rahul-reddy-ekkati-7a72a438b/)
+Rahul Reddy Ekkati · [LinkedIn](https://www.linkedin.com/in/rahulreddyekkati/)
